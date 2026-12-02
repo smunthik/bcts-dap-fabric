@@ -1169,6 +1169,418 @@ table 'bcts_reporting timber_inventory_development_in_progress_hist'
 
 		annotation SummarizationSetBy = Automatic
 
+	column cfs_ubi
+		dataType: string
+		lineageTag: 26e86308-6fc6-485d-a13a-3fa355cad12c
+		summarizeBy: none
+		sourceColumn: cfs_ubi
+
+		annotation SummarizationSetBy = Automatic
+
+	column first_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 9a38012d-bb0f-47c1-b0b5-f14db4a485d6
+		summarizeBy: none
+		sourceColumn: first_date
+
+		variation Variation
+			isDefault
+			relationship: df6e1234-06aa-4c1b-ad66-6232ffe2a40f
+			defaultHierarchy: LocalDateTable_7b6b5417-8e40-4508-9335-7dd6c36a49b4.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column last_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: ff9ff564-39cd-4333-80f4-0502978a109c
+		summarizeBy: none
+		sourceColumn: last_date
+
+		variation Variation
+			isDefault
+			relationship: debf831a-367a-4ebd-b25b-45117684438d
+			defaultHierarchy: LocalDateTable_1cfd4c1f-2947-4c7c-bfc1-7ac7144f3d8f.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column total_amount
+		dataType: double
+		lineageTag: f1b93bdc-702e-48c6-bfd1-1bc125f0976c
+		summarizeBy: sum
+		sourceColumn: total_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column first_layout_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 5b2ff3b5-e2c5-420d-903c-f26c596490ad
+		summarizeBy: none
+		sourceColumn: first_layout_date
+
+		variation Variation
+			isDefault
+			relationship: e0b0602b-07f3-4e16-b189-e2e8725f4e59
+			defaultHierarchy: LocalDateTable_b07b7331-36d3-4a21-9757-2b1431ae130d.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column first_layout_amount
+		dataType: double
+		lineageTag: 4890bb9b-9bc6-40a1-9a7d-d0b0b4278eaf
+		summarizeBy: sum
+		sourceColumn: first_layout_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column last_layout_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 288d9565-7072-4a0e-b4c7-38794d87f50b
+		summarizeBy: none
+		sourceColumn: last_layout_date
+
+		variation Variation
+			isDefault
+			relationship: 6687c2d7-be26-47b2-af31-ba6ac3af229e
+			defaultHierarchy: LocalDateTable_910355e5-111c-4b24-bbce-550272f90986.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column last_layout_amount
+		dataType: double
+		lineageTag: 2816c293-7de1-4d02-8564-f4525164883e
+		summarizeBy: sum
+		sourceColumn: last_layout_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column layout_amount_no_7017_7018
+		dataType: double
+		lineageTag: f5429d50-3e02-4c81-aac7-8819f38e7f94
+		summarizeBy: sum
+		sourceColumn: layout_amount_no_7017_7018
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column layout_amount_7017
+		dataType: double
+		lineageTag: 323d398e-f055-4026-bd93-898e9e12ae50
+		summarizeBy: sum
+		sourceColumn: layout_amount_7017
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column layout_amount_7018
+		dataType: double
+		lineageTag: b37ffb02-0aec-4289-82f2-c2e57effbe17
+		summarizeBy: sum
+		sourceColumn: layout_amount_7018
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column layout_amount
+		dataType: double
+		lineageTag: 2cf98384-2da2-4208-af7f-ba68a03fedee
+		summarizeBy: sum
+		sourceColumn: layout_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column planning_amount
+		dataType: double
+		lineageTag: c946a7fa-7377-476c-90f4-8d751c4416ce
+		summarizeBy: sum
+		sourceColumn: planning_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column silviculture_amount
+		dataType: double
+		lineageTag: 59dd24c3-736b-44b2-8744-1b71150a4290
+		summarizeBy: sum
+		sourceColumn: silviculture_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42420
+		dataType: double
+		lineageTag: cb5b1ea0-98ec-4c5c-90d6-4f46027f18e5
+		summarizeBy: sum
+		sourceColumn: service_line_42420
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42421
+		dataType: double
+		lineageTag: 209c79e1-7c86-416b-8119-4f9a90ee084d
+		summarizeBy: sum
+		sourceColumn: service_line_42421
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42430
+		dataType: double
+		lineageTag: dac271d7-7c84-4f6f-ac99-6c7b931ac45d
+		summarizeBy: sum
+		sourceColumn: service_line_42430
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42467
+		dataType: double
+		lineageTag: 5db19ddd-a69f-4c6e-bbdf-f8db067f1f40
+		summarizeBy: sum
+		sourceColumn: service_line_42467
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42468
+		dataType: double
+		lineageTag: e48bb281-fec4-4cf6-9884-a59024569aa7
+		summarizeBy: sum
+		sourceColumn: service_line_42468
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42469
+		dataType: double
+		lineageTag: 8d5c0a5f-7066-4c71-8f79-4029b3db8026
+		summarizeBy: sum
+		sourceColumn: service_line_42469
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42470
+		dataType: double
+		lineageTag: a842ecc4-7772-4813-9a53-80dd2dbad170
+		summarizeBy: sum
+		sourceColumn: service_line_42470
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42471
+		dataType: double
+		lineageTag: bc1fa1f3-db06-4f48-b03c-961ceb50a7cb
+		summarizeBy: sum
+		sourceColumn: service_line_42471
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42472
+		dataType: double
+		lineageTag: 66dc9417-c28c-4db5-b0e5-03faec48396e
+		summarizeBy: sum
+		sourceColumn: service_line_42472
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42501
+		dataType: double
+		lineageTag: 2de8eea6-8ff2-43bf-bda4-1fb5612b62d6
+		summarizeBy: sum
+		sourceColumn: service_line_42501
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42503
+		dataType: double
+		lineageTag: b1311af6-9f89-48fb-a775-46fea6bf9359
+		summarizeBy: sum
+		sourceColumn: service_line_42503
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42504
+		dataType: double
+		lineageTag: 4f27e1ed-3627-408c-bf0f-1214e795dfa8
+		summarizeBy: sum
+		sourceColumn: service_line_42504
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42506
+		dataType: double
+		lineageTag: f3c26bc7-a4b8-4dcb-8b0f-1b6e5582b713
+		summarizeBy: sum
+		sourceColumn: service_line_42506
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42507
+		dataType: double
+		lineageTag: 813c9b24-a4c7-454c-bbd7-6143978c2a24
+		summarizeBy: sum
+		sourceColumn: service_line_42507
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42520
+		dataType: double
+		lineageTag: 760f692c-557d-4a1d-bd3a-ed91264caf4e
+		summarizeBy: sum
+		sourceColumn: service_line_42520
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42521
+		dataType: double
+		lineageTag: cd4a8121-db76-47aa-8242-81adfdad1d04
+		summarizeBy: sum
+		sourceColumn: service_line_42521
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42524
+		dataType: double
+		lineageTag: 6ff8c935-80a6-46ff-95cc-3395a9746404
+		summarizeBy: sum
+		sourceColumn: service_line_42524
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42550
+		dataType: double
+		lineageTag: fdaafd4b-802c-4aa9-b51a-3446be3ea417
+		summarizeBy: sum
+		sourceColumn: service_line_42550
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42552
+		dataType: double
+		lineageTag: 8bcb0a62-c19e-4828-a6ac-736bb5cf0774
+		summarizeBy: sum
+		sourceColumn: service_line_42552
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42553
+		dataType: double
+		lineageTag: 79c78b46-2dc8-4a4f-bfbb-b7dcb30c216f
+		summarizeBy: sum
+		sourceColumn: service_line_42553
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42554
+		dataType: double
+		lineageTag: afaa0a18-a7e2-409b-be37-ced25dd79c8e
+		summarizeBy: sum
+		sourceColumn: service_line_42554
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42556
+		dataType: double
+		lineageTag: 5c46df68-8166-485a-b5fb-f67c669415bd
+		summarizeBy: sum
+		sourceColumn: service_line_42556
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42558
+		dataType: double
+		lineageTag: 656797e7-d210-41f4-b2e6-2eb47836a410
+		summarizeBy: sum
+		sourceColumn: service_line_42558
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42559
+		dataType: double
+		lineageTag: 231e02c7-e22a-44b3-a759-def94a15a808
+		summarizeBy: sum
+		sourceColumn: service_line_42559
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column service_line_42579
+		dataType: double
+		lineageTag: a29bda27-9cc2-48d1-b200-6a2611484e41
+		summarizeBy: sum
+		sourceColumn: service_line_42579
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	partition 'bcts_reporting timber_inventory_development_in_progress_hist' = m
 		mode: import
 		source =

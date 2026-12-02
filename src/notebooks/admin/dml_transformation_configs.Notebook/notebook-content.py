@@ -212,7 +212,7 @@ branch_name = notebookutils.variableLibrary.getLibrary("DATABASE-CONNECTIONS")["
 upsert_transformation_config(
     report_name="Development in Progress",
     sql_path="sql/timber_inventory_development_in_progress.sql",
-    enabled_ind="Y",
+    enabled_ind="N",
     target_table="timber_inventory_development_in_progress",
     target_schema="bcts_reporting",
     branch_name=branch_name,

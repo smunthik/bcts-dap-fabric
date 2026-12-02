@@ -338,3 +338,23 @@ relationship 7055c453-d25d-488b-a9a0-45ea0f6b3b35
 	fromColumn: 'bcts_reporting timber_inventory_development_in_progress'.last_layout_date
 	toColumn: LocalDateTable_9f4f8052-8f6f-49a1-ba3f-b44a53883827.Date
 
+relationship df6e1234-06aa-4c1b-ad66-6232ffe2a40f
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'bcts_reporting timber_inventory_development_in_progress_hist'.first_date
+	toColumn: LocalDateTable_7b6b5417-8e40-4508-9335-7dd6c36a49b4.Date
+
+relationship debf831a-367a-4ebd-b25b-45117684438d
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'bcts_reporting timber_inventory_development_in_progress_hist'.last_date
+	toColumn: LocalDateTable_1cfd4c1f-2947-4c7c-bfc1-7ac7144f3d8f.Date
+
+relationship e0b0602b-07f3-4e16-b189-e2e8725f4e59
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'bcts_reporting timber_inventory_development_in_progress_hist'.first_layout_date
+	toColumn: LocalDateTable_b07b7331-36d3-4a21-9757-2b1431ae130d.Date
+
+relationship 6687c2d7-be26-47b2-af31-ba6ac3af229e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'bcts_reporting timber_inventory_development_in_progress_hist'.last_layout_date
+	toColumn: LocalDateTable_910355e5-111c-4b24-bbce-550272f90986.Date
+
